@@ -1,5 +1,17 @@
 ## Changelog
 
+#### Version 1.0.4 (12/22/2014)
+
+* Remove (transparent) styling of legend colors
+* Add back styling of red links (non-existant wiki pages)
+* Infobox
+  * All background color styles (th & td) will now default to #333.
+  * Svg images within this box are now inverted.
+* All active (actively-clicked upon) png images on the page will now invert
+  * Not all inline svg images should be inverted, e.g. wiki icons.
+  * This method allows clicking the image to make it easier to read
+  * Try clicking on [this example](http://en.wikipedia.org/wiki/Aspirin#Physical_properties).
+
 #### Version 1.0.3 (11/30/2014)
 
 * Portal page
