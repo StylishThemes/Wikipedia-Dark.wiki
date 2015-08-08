@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.0.5 (8/8/2015)
+
+* Remove border radius.
+
 #### Version 1.0.4 (12/22/2014)
 
 * Remove (transparent) styling of legend colors
