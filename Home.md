@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.0.6 (8/11/2015)
+
+* Add TOC colors; see [pull #4](https://github.com/StylishThemes/Wikipedia-Dark/pull/4). Thanks [@40n](https://github.com/40n)!
+
 #### Version 1.0.5 (8/8/2015)
 
 * Remove border radius.
