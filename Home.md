@@ -1,5 +1,13 @@
 ## Changelog
 
+#### Version 1.0.7 (9/4/2015)
+
+* Improve table cell text visibility. Merged [pull #5](https://github.com/StylishThemes/Wikipedia-Dark/pull/5).
+* Reverted pull #5 which lightened the cell text and darkened the cell background instead.
+* Add table row striping.
+* Style `<kbd>` elements & darken some table backgrounds.
+* Darken wiki editor style.
+
 #### Version 1.0.6 (8/11/2015)
 
 * Add TOC colors; see [pull #4](https://github.com/StylishThemes/Wikipedia-Dark/pull/4). Thanks [@40n](https://github.com/40n)!
