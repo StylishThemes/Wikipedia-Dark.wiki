@@ -69,11 +69,11 @@
   * In Firefox, you will be limited to not being able to easily find & edit the style to customize it even further, within the stylish editor.
 
 #### Grunt user
-* Run `grunt user` to create a style that can be directly copy & pasted into the http://userstyles.org/styles/35345 style.
+* Run `grunt user` to create a style that can be directly copy & pasted into the https://userstyles.org/styles/105844 style.
 * Editing of the userstyles.org site styles is currently reserved for the [owners](https://github.com/orgs/StylishThemes/teams/owners) of the StylishThemes organization.
 
 #### Grunt usermin
-* Run `grunt usermin` to create a style that can be directly copy & pasted into the http://userstyles.org/styles/35345 style.
+* Run `grunt usermin` to create a style that can be directly copy & pasted into the https://userstyles.org/styles/105844 style.
 * Note: This minified css appears to work on userstyles.org without any issues, but when the user tries to view the css there ("Show CSS" toggle), it gets truncated (horizontally).
 
 #### Grunt watch
