@@ -1,5 +1,10 @@
 ## Changelog
 
+#### Version 1.0.9 (10/3/2015)
+
+* Add user selected visited link color. Fixes [issue #13](https://github.com/StylishThemes/Wikipedia-Dark/issues/13).
+* Add grunt build process. See [wiki documentation](https://github.com/StylishThemes/Wikipedia-Dark/wiki/Build) for more details.
+
 #### Version 1.0.8 (10/2/2015)
 
 * Use dark background table headers; see [pull #6](https://github.com/StylishThemes/Wikipedia-Dark/pull/6).
