@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.0.11 (1/2/2016)
+
+* Dark background & brighter text for table footer; see [pull #9](https://github.com/StylishThemes/Wikipedia-Dark/pull/9).
+
 #### Version 1.0.10 (12/22/2015)
 
 * Darken cells with white background. Fixes [issue #15](https://github.com/StylishThemes/Wikipedia-Dark/issues/15).
