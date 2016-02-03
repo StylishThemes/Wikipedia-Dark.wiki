@@ -1,5 +1,10 @@
 ## Changelog
 
+#### Version 1.0.12 (2/3/2016)
+
+* Global: Add missing styles.
+* Grunt: Change default visited link color.
+
 #### Version 1.0.11 (1/2/2016)
 
 * Dark background & brighter text for table footer; see [pull #9](https://github.com/StylishThemes/Wikipedia-Dark/pull/9).
