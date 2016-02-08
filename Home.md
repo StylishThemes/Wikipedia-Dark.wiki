@@ -1,5 +1,11 @@
 ## Changelog
 
+#### Version 1.0.13 (2/8/2016)
+
+* Readme: update screenshots.
+* Add beta testing popups styling; see [pull #16](https://github.com/StylishThemes/Wikipedia-Dark/pull/16). Thanks [@chj1axr0](https://github.com/chj1axr0)!
+* Add style to preference tabs.
+
 #### Version 1.0.12 (2/3/2016)
 
 * Global: Add missing styles.
