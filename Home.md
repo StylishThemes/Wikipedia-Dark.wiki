@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.0.14 (4/15/2016)
+
+* Make selection style match the base color.
+
 #### Version 1.0.13 (2/8/2016)
 
 * Readme: update screenshots.
