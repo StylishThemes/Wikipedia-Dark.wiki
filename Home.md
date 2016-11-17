@@ -1,5 +1,10 @@
 ## Changelog
 
+#### Version 1.0.15 (11/16/2016)
+
+* Editor: various tweaks.
+* Invert inline images.
+
 #### Version 1.0.14 (4/15/2016)
 
 * Make selection style match the base color.
