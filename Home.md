@@ -1,5 +1,9 @@
 ## Changelog
 
+#### Version 1.0.16 (12/1/2016)
+
+* Extra: Fix Google Translate extension style. See https://forum.userstyles.org/discussion/52537/x
+
 #### Version 1.0.15 (11/16/2016)
 
 * Editor: various tweaks.
