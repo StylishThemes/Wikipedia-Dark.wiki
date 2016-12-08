@@ -1,5 +1,10 @@
 ## Changelog
 
+### Version 1.0.18 (12/8/2016)
+
+* Added support for related pages from beta. See [pull #19](https://github.com/StylishThemes/Wikipedia-Dark/pull/19); thanks [@chj1axr0](https://github.com/chj1axr0)!
+* Inlcude missing `<code>` definitions.
+
 ### Version 1.0.17 (12/4/2016)
 
 * Invert header icons & notification background. Fixes [issue #17](https://github.com/StylishThemes/Wikipedia-Dark/issues/17).
