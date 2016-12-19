@@ -1,6 +1,6 @@
 ## Changelog
 
-### Version 1.0.19 (12/18/2016)
+### Version 1.0.19 (12/19/2016)
 
 * Define text color in pre elements. Fixes [issue #20](https://github.com/StylishThemes/Wikipedia-Dark/issues/20).
 
