@@ -1,5 +1,9 @@
 ## Changelog
 
+### Version 1.0.21 (1/6/2017)
+
+* Add nav popup styling. Fixes [issue #21](https://github.com/StylishThemes/Wikipedia-Dark/issues/21).
+
 ### Version 1.0.19 & 1.0.20 (12/19/2016)
 
 * Define text color in pre elements. Fixes [issue #20](https://github.com/StylishThemes/Wikipedia-Dark/issues/20).
