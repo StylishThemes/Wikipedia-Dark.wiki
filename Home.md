@@ -1,5 +1,10 @@
 ## Changelog
 
+### Version 1.0.22 (1/14/2017)
+
+* Add background for musical track list. See [pull #23](https://github.com/StylishThemes/Wikipedia-Dark/pull/23); thanks [@DeathTBO](https://github.com/DeathTBO)!
+* Combine definitions from [pull #23](https://github.com/StylishThemes/Wikipedia-Dark/pull/23) & add alt row color.
+
 ### Version 1.0.21 (1/6/2017)
 
 * Add nav popup styling. Fixes [issue #21](https://github.com/StylishThemes/Wikipedia-Dark/issues/21).
