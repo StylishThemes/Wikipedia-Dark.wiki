@@ -1,5 +1,11 @@
 ## Changelog
 
+### Version 1.0.23 (1/17/2017)
+
+* Fix various blue background &amp; text color.
+* Various text & background fixes.
+* Remove overriding styles in wikEd frame. Fixes [issue #24](https://github.com/StylishThemes/Wikipedia-Dark/issues/24).
+
 ### Version 1.0.22 (1/14/2017)
 
 * Add background for musical track list. See [pull #23](https://github.com/StylishThemes/Wikipedia-Dark/pull/23); thanks [@DeathTBO](https://github.com/DeathTBO)!
