@@ -1,5 +1,15 @@
 ## Changelog
 
+### Version 1.0.23 (8/14/2017)
+
+* Remove blockquote white background. See [issue #22](https://github.com/StylishThemes/Wikipedia-Dark/issues/22).
+* Invert math fallback images. Fixes [issue #22](https://github.com/StylishThemes/Wikipedia-Dark/issues/22).
+* Readme:
+  * Fix link to contributors.
+  * Add Stylus Firefox addon link.
+  * Add Stylus for Opera link.
+  * Add AUTHORS & LICENSE files.
+
 ### Version 1.0.23 (1/17/2017)
 
 * Fix various blue background &amp; text color.
