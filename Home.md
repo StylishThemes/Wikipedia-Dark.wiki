@@ -1,6 +1,11 @@
 ## Changelog
 
-### Version 1.0.23 (8/14/2017)
+### Version 1.0.25 (8/22/2017)
+
+* Skip spans with a set background color. Fixes [issue #26](https://github.com/StylishThemes/Wikipedia-Dark/issues/26).
+* Update dependencies.
+
+### Version 1.0.24 (8/14/2017)
 
 * Remove blockquote white background. See [issue #22](https://github.com/StylishThemes/Wikipedia-Dark/issues/22).
 * Invert math fallback images. Fixes [issue #22](https://github.com/StylishThemes/Wikipedia-Dark/issues/22).
