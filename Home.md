@@ -1,5 +1,10 @@
 ## Changelog
 
+### Version 1.0.27 (8/28/2017)
+
+* Remove gradient background. See [issue #27](https://github.com/StylishThemes/Wikipedia-Dark/issues/27).
+* Add body text color.
+
 ### Version 1.0.26 (8/27/2017)
 
 * Bright preference form elements.
