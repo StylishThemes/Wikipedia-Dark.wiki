@@ -1,5 +1,10 @@
 ## Changelog
 
+### Version 1.0.26 (8/27/2017)
+
+* Bright preference form elements.
+* Disable all bright box-shadow definitions. See [issue #27](https://github.com/StylishThemes/Wikipedia-Dark/issues/27).
+
 ### Version 1.0.25 (8/22/2017)
 
 * Skip spans with a set background color. Fixes [issue #26](https://github.com/StylishThemes/Wikipedia-Dark/issues/26).
