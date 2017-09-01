@@ -1,5 +1,9 @@
 ## Changelog
 
+### Version 1.0.29 (9/1/2017)
+
+* Tables: Do not lighten black header text ([example](https://en.wikipedia.org/wiki/Comparison_of_eDonkey_software)).
+
 ### Version 1.0.27 &ndash; 1.0.28 (8/28/2017)
 
 * Add body text color.
