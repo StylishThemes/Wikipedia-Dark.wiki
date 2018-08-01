@@ -1,3 +1,7 @@
+# **This feature is no longer available**
+
+The style was converted into a [userCSS](https://github.com/openstyles/stylus/wiki/UserCSS) format and customization can now be applied from within the browser.
+
 ## Build a Custom Theme
 
 ### Getting Started
