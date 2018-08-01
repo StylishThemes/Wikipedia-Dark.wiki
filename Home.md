@@ -1,3 +1,7 @@
+# **This change log is no longer being updated**
+
+Please refer to the [commit list](https://github.com/StylishThemes/Wikipedia-Dark/commits/master) to check the changes.
+
 ## Changelog
 
 ### Version 1.0.30 &ndash; 1.0.31 (9/26/2017)
